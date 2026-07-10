@@ -43,8 +43,19 @@ export default async function ResearchArticlePage({ params }) {
     author_name,
     author_designation,
     author_image,
-    date_of_publishing
+    date_of_
   } = article.acf || {};
+
+  // Format YYYYMMDD to readable date
+  let formattedDate = null;
+  if (date_of_ && date_of_.length === 8) {
+    const year = parseInt(date_of_.substring(0, 4), 10);
+    const month = parseInt(date_of_.substring(4, 6), 10) - 1;
+    const day = parseInt(date_of_.substring(6, 8), 10);
+    formattedDate = new Date(year, month, day).toLocaleDateString('en-US', { 
+      year: 'numeric', month: 'long', day: 'numeric' 
+    });
+  }
 
   return (
     <>
@@ -85,10 +96,10 @@ export default async function ResearchArticlePage({ params }) {
                 <p className="font-semibold text-charcoal">{author_name || 'Editorial Team'}</p>
                 <div className="text-xs text-slate flex items-center gap-2">
                   <span>{author_designation || 'Researcher'}</span>
-                  {date_of_publishing && (
+                  {formattedDate && (
                     <>
                       <span>&bull;</span>
-                      <span>{date_of_publishing}</span>
+                      <span>{formattedDate}</span>
                     </>
                   )}
                 </div>
@@ -103,7 +114,7 @@ export default async function ResearchArticlePage({ params }) {
                 src={banner_image}
                 alt={article.title.rendered}
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(max-width: 1024px) 100vw, 1024px"
                 priority
               />
@@ -111,23 +122,30 @@ export default async function ResearchArticlePage({ params }) {
           )}
 
           {/* Article Content */}
-          <div className="max-w-3xl mx-auto bg-white rounded-[2rem] p-8 md:p-12 shadow-sm border border-sand">
-            {contentHTML ? (
-              <div 
-                className="prose prose-lg prose-slate max-w-none 
-                           prose-headings:font-[family-name:var(--font-fraunces)] prose-headings:text-charcoal
-                           prose-a:text-sage-dark hover:prose-a:text-sage
-                           prose-img:rounded-xl"
-                dangerouslySetInnerHTML={{ __html: contentHTML }}
-              />
+          <div className="container-editorial">
+            <div className="max-w-3xl mx-auto bg-white rounded-[2rem] p-8 md:p-12 shadow-sm border border-sand">
+              {contentHTML ? (
+                <div 
+                  className="prose prose-lg prose-slate max-w-none 
+                             prose-headings:font-[family-name:var(--font-fraunces)] prose-headings:text-charcoal
+                             prose-a:text-sage-dark hover:prose-a:text-sage
+                             prose-img:rounded-xl prose-img:mx-auto prose-img:w-full prose-img:my-12"
+                  dangerouslySetInnerHTML={{ 
+                    __html: contentHTML
+                      // 1. Remove WP thumbnail sizing (-300x300) from image URLs to load high-res originals
+                      .replace(/-\d+x\d+(?=\.[a-z]{3,4})/gi, '')
+                      // 2. Remove hardcoded width and height attributes so images expand to container width
+                      .replace(/<img[^>]*>/g, (img) => img.replace(/\s(width|height)="[^"]*"/g, '')) 
+                  }}
+                />
             ) : (
               <p className="text-slate italic">Content coming soon...</p>
             )}
           </div>
-          
-        </article>
-      </main>
-      <Footer />
-    </>
-  );
+        </div>
+      </article>
+    </main>
+    <Footer />
+  </>
+);
 }

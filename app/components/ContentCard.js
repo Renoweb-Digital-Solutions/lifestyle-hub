@@ -17,14 +17,18 @@ export default function ContentCard({ card }) {
       id={`card-${card.id}`}
     >
       {/* Image */}
-      <div className="relative aspect-[16/10] overflow-hidden">
-        <Image
-          src={card.image}
-          alt={card.headline}
-          fill
-          className="object-cover transition-transform duration-700 group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-        />
+      <div className="relative aspect-[16/10] overflow-hidden bg-slate/10 flex items-center justify-center">
+        {typeof card.image === 'string' && card.image !== '' ? (
+          <Image
+            src={card.image}
+            alt={card.headline || "Content image"}
+            fill
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          />
+        ) : (
+          <span className="text-slate/40 text-sm font-medium">No Image</span>
+        )}
         <div className="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/10 transition-colors duration-300" />
 
         {/* Arrow */}

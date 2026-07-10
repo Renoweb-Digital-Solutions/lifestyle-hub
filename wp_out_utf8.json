@@ -1,0 +1,190 @@
+{
+  "id": 21,
+  "date": "2026-07-10T14:21:53",
+  "date_gmt": "2026-07-10T14:21:53",
+  "guid": {
+    "rendered": "https://backend.lifestylerenoweb.live/?post_type=research-article&#038;p=21"
+  },
+  "modified": "2026-07-10T14:29:45",
+  "modified_gmt": "2026-07-10T14:29:45",
+  "slug": "india-advertisers-of-the-month-2026",
+  "status": "publish",
+  "type": "research-article",
+  "link": "https://backend.lifestylerenoweb.live/research-article/india-advertisers-of-the-month-2026/",
+  "title": {
+    "rendered": "India Advertisers of the Month 2026"
+  },
+  "content": {
+    "rendered": "",
+    "protected": false
+  },
+  "featured_media": 0,
+  "parent": 0,
+  "template": "",
+  "meta": {
+    "_acf_changed": true
+  },
+  "research-category": [
+    12
+  ],
+  "research-type": [
+    4
+  ],
+  "class_list": [
+    "post-21",
+    "research-article",
+    "type-research-article",
+    "status-publish",
+    "hentry",
+    "research-category-nomadic-living",
+    "research-type-narrative"
+  ],
+  "acf": {
+    "title": "India Advertisers of the Month 2026",
+    "banner_image": 24,
+    "short_desc": "Every month, YouGov identifies the brands generating the strongest surge in Ad Awareness scores in India.",
+    "article": "<div class=\"description-content\">\r\n<p data-block-key=\"tansz\">Every month, YouGov identifies the brands generating the strongest surge in Ad Awareness scores in India.</p>\r\n<p data-block-key=\"2qsav\">Using data from <a href=\"https://en-us/business/products/brandindex\" target=\"_blank\" rel=\"noopener\">YouGov BrandIndex</a>, our daily brand tracking solution, we measure Ad Awareness, the percentage of consumers who have seen an advertisement for a brand in the past two weeks. The brands featured here recorded the largest increase in Ad Awareness in the latest month compared to the previous month.</p>\r\n\r\n</div>\r\n<div class=\"description-content\">\r\n<h2 id=\"top-10-india-advertisers-of-the-month:-may-2026\" data-block-key=\"0gw5q\"><b>Top 10 India Advertisers of the Month: May 2026</b></h2>\r\n<ol>\r\n \t<li data-block-key=\"cnoll\"><b>State Bank of India (SBI)</b> – 5.7 percentage-point increase (from 42.6% in April to 48.3% in May)</li>\r\n \t<li data-block-key=\"2nj9v\"><b>Malabar Gold &amp; Diamonds</b> – 4.8 percentage-point increase (from 36.0% in April to 40.8% in May)</li>\r\n \t<li data-block-key=\"c79u4\"><b>Blinkit</b> – 4.5 percentage-point increase (from 30.9% in April to 35.4% in May)</li>\r\n \t<li data-block-key=\"b2dbh\"><b>Vivo smartphones</b> – 4.5 percentage-point increase (from 24.8% in April to 29.3% in May)</li>\r\n \t<li data-block-key=\"atkjk\"><b>Fortune</b> – 4.5 percentage-point increase (from 22.5% in April to 27.0% in May)</li>\r\n \t<li data-block-key=\"7ddqf\"><b>Zomato</b> – 4.4 percentage-point increase (from 50.8% in April to 55.2% in May)</li>\r\n \t<li data-block-key=\"80m7g\"><b>SonyLIV</b> – 4.4 percentage-point increase (from 17.0% in April to 21.4% in May)</li>\r\n \t<li data-block-key=\"28d0j\"><b>Levi's</b> – 4.2 percentage-point increase (from 34.5% in April to 38.7% in May)</li>\r\n \t<li data-block-key=\"fqjrk\"><b>Flying Machine</b> – 4.0 percentage-point increase (from 10.3% in April to 14.3% in May)</li>\r\n \t<li data-block-key=\"caosm\"><b>Shopify</b> – 3.9 percentage-point increase (from 7.9% in April to 11.8% in May)</li>\r\n</ol>\r\n<img class=\"alignnone size-medium wp-image-22\" src=\"https://backend.lifestylerenoweb.live/wp-content/uploads/2026/07/2026_May_AOTM_IN.format-webp-300x300.webp\" alt=\"\" width=\"300\" height=\"300\" />\r\n\r\n</div>\r\n<h3 id=\"methodology:\" data-block-key=\"ettr8\">Methodology:</h3>\r\n<p data-block-key=\"diduq\"><i>YouGov BrandIndex collects data on thousands of brands every day. Ad Awareness is based on the question: “Which of the following consumer brands have you seen an advertisement for in the past two weeks?\"</i></p>\r\n<p data-block-key=\"gqno\"><i>Rankings in this article are based on change in Ad Awareness. To qualify as top improvers, a minimum base size of 300 (n) is required. In cases where the change in scores is the same between two brands, the current scores are used as a secondary metric to determine their ranking.</i></p>\r\n<p data-block-key=\"akuhc\"><i>Brands tracked across multiple sectors are ranked based on their highest-performing sector. Both parent and child brands, such as Google and YouTube, are included to allow for greater granularity in performance tracking.</i></p>",
+    "author_name": "Anna Joseph",
+    "author_designation": "Editorial Graduate",
+    "author_image": 23,
+    "date_of_": "20260710"
+  },
+  "_links": {
+    "self": [
+      {
+        "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-article/21",
+        "targetHints": {
+          "allow": [
+            "GET"
+          ]
+        }
+      }
+    ],
+    "collection": [
+      {
+        "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-article"
+      }
+    ],
+    "about": [
+      {
+        "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/types/research-article"
+      }
+    ],
+    "wp:attachment": [
+      {
+        "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/media?parent=21"
+      }
+    ],
+    "wp:term": [
+      {
+        "taxonomy": "research-category",
+        "embeddable": true,
+        "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-category?post=21"
+      },
+      {
+        "taxonomy": "research-type",
+        "embeddable": true,
+        "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-type?post=21"
+      }
+    ],
+    "curies": [
+      {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "wp:term": [
+      [
+        {
+          "id": 12,
+          "link": "https://backend.lifestylerenoweb.live/research-category/nomadic-living/",
+          "name": "Nomadic Living",
+          "slug": "nomadic-living",
+          "taxonomy": "research-category",
+          "acf": [],
+          "_links": {
+            "self": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-category/12",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-category"
+              }
+            ],
+            "about": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/taxonomies/research-category"
+              }
+            ],
+            "wp:post_type": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-article?research-category=12"
+              }
+            ],
+            "curies": [
+              {
+                "name": "wp",
+                "href": "https://api.w.org/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": 4,
+          "link": "https://backend.lifestylerenoweb.live/research-type/narrative/",
+          "name": "Narrative",
+          "slug": "narrative",
+          "taxonomy": "research-type",
+          "acf": [],
+          "_links": {
+            "self": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-type/4",
+                "targetHints": {
+                  "allow": [
+                    "GET"
+                  ]
+                }
+              }
+            ],
+            "collection": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-type"
+              }
+            ],
+            "about": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/taxonomies/research-type"
+              }
+            ],
+            "wp:post_type": [
+              {
+                "href": "https://backend.lifestylerenoweb.live/wp-json/wp/v2/research-article?research-type=4"
+              }
+            ],
+            "curies": [
+              {
+                "name": "wp",
+                "href": "https://api.w.org/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ]
+    ]
+  }
+}

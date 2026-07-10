@@ -14,7 +14,9 @@ export default function TopicContent({ topic, articles, types }) {
 
     return {
       id: article.id,
-      image: article.acf?.banner_image || '',
+      image: typeof article.acf?.banner_image === 'string' 
+        ? article.acf.banner_image 
+        : (article.acf?.banner_image?.url || ''),
       headline: article.title.rendered,
       tag: mainType ? mainType.name : 'Analytics',
       readTime: '',
